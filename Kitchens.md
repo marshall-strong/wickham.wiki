@@ -2,7 +2,7 @@
 
 Kitchens are where food is stored, prepared, and served to customers. 
 
-## (Main Barn)[https://github.com/marshall-strong/wickham/wiki/Main-Barn] Kitchens
+## [Main Barn](https://github.com/marshall-strong/wickham/wiki/Main-Barn) Kitchens
 
 * Bakery 
 
@@ -10,7 +10,7 @@ Kitchens are where food is stored, prepared, and served to customers.
 
 * Smoke Shack
 
-## (Food Barn)[https://github.com/marshall-strong/wickham/wiki/Food-Barn] Kitchens
+## [Food Barn](https://github.com/marshall-strong/wickham/wiki/Food-Barn) Kitchens
 
 * Shakes & Cakes
 
@@ -22,7 +22,7 @@ Kitchens are where food is stored, prepared, and served to customers.
 
 * Grill Shack 
 
-## (Corn Barn)[https://github.com/marshall-strong/wickham/wiki/Corn-Barn] Kitchens
+## [Corn Barn](https://github.com/marshall-strong/wickham/wiki/Corn-Barn) Kitchens
 
 * Kettle Barn Kitchen
 

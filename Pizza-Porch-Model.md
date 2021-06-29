@@ -1,6 +1,8 @@
 # Pizza Porch Model
 
-## Building _(model)_
+## Models
+
+### Building _(model)_
 
 * kitchens _(array)_
 
@@ -8,7 +10,7 @@ a **Building** can contain one or more **Kitchens**
 
 `// the Food Barn is one of the Buildings at Wickham Farms`
 
-## Kitchen _(model)_
+### Kitchen _(model)_
 
 * name _(string)_
 
@@ -32,7 +34,7 @@ The POS items that are available for sale at the kitchen
 // eventually, the model will expand to offer Combos and drinks
 `
 
-## POS Item _(model)_
+### POS Item _(model)_
 
 * display_name _(string)_
 
@@ -45,20 +47,20 @@ The POS items that are available for sale at the kitchen
 // {"Cheese Pizza Combo", $12, [Cheese Pizza, Soda]}
 `
 
-## Prepared Food _(model)_ 
+### Prepared Food _(model)_ 
 
 * recipes _(array) Recipe objects_
 
 * paper_products _(array) Paper Product objects_
 
-## Recipe _(model)_
+### Recipe _(model)_
 
 * prepared_food_id _(foreign key)_
 * quantity_produced _(object) Measurement object_
 * ingredients _(array) Ingredient objects_
 * directions _(string)_
 
-## Ingredient _(model)_
+### Ingredient _(model)_
 
 * name _(string)_
 
@@ -68,7 +70,7 @@ The POS items that are available for sale at the kitchen
 
 a Measurement with both numeric quantity and unit of measure
 
-## Measurement _(model)_
+### Measurement _(model)_
 
 * numeric_quantity (float)
 
@@ -78,15 +80,7 @@ a Measurement with both numeric quantity and unit of measure
 
 
 
-
-
-
-### Pizza Recipe
-* prepared_food_id _(foreign key)_
-* quantity_produced _(object) Measurement object_
-* ingredients _(array) Ingredient objects_
-* directions _(string)_
-`
+```js
 // Cheese Pizza Recipe
 {
   prepared_food_id: Cheese Pizza id,
@@ -98,7 +92,7 @@ a Measurement with both numeric quantity and unit of measure
   ],
   directions: "Here are the steps for making a pizza...",
 }
-`
+```
 
 ### Paper/Plastic Products (model)
 

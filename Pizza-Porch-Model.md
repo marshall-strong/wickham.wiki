@@ -30,9 +30,10 @@ Food that is prepared inside of the kitchen. In some cases, food will be sold so
 
 The POS items that are available for sale at the kitchen
 
-`// in this model, "Cheese Pizza: $10" is the only POS menu option
+```
+// in this model, "Cheese Pizza: $10" is the only POS menu option
 // eventually, the model will expand to offer Combos and drinks
-`
+```
 
 ### POS Item _(model)_
 
@@ -42,10 +43,10 @@ The POS items that are available for sale at the kitchen
 
 * food_included _(array) Prepared Food objects_
 
-`
+```
 // {"Cheese Pizza", $10, [Cheese Pizza]}
 // {"Cheese Pizza Combo", $12, [Cheese Pizza, Soda]}
-`
+```
 
 ### Prepared Food _(model)_ 
 
@@ -76,7 +77,12 @@ a Measurement with both numeric quantity and unit of measure
 
 * unit_of_measure (string)
 
-`{numeric_quantity: 2, unit_of_measure: "ounces"}`
+```js
+{
+  numeric_quantity: 2, 
+  unit_of_measure: "ounces"
+}
+```
 
 
 

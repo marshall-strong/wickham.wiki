@@ -2,29 +2,29 @@
 
 ## Building _(model)_
 
-* kitchens (array)
+* kitchens _(array)_
 
 a **Building** can contain one or more **Kitchens**
 
 `// the Food Barn is one of the Buildings at Wickham Farms`
 
-## Kitchen (model)
+## Kitchen _(model)_
 
-* name (string)
+* name _(string)_
 
-* building_id (integer)
+* building_id _(integer)_
 
 a **Kitchen** is located inside of a **Building**
 
 `// the "Pizza Porch" is one of the three Kitchens located in the Food Barn`
 
-* food_prepared (array of Prepared Food objects)
+* food_prepared _(array) Prepared Food objects_
 
 Food that is prepared inside of the kitchen. In some cases, food will be sold somewhere other than where it is prepared (not relevant for Pizza, more for Pulled Pork, Doughnuts, Kettle Corn, etc). 
 
 `// in this model, the Pizza Porch only prepares one food: Cheese Pizza`
 
-* pos_menu (array of POS Item objects)
+* pos_menu _(array) POS Item objects_
 
 The POS items that are available for sale at the kitchen
 
@@ -32,27 +32,45 @@ The POS items that are available for sale at the kitchen
 // eventually, the model will expand to offer Combos and drinks
 `
 
-## POS Item (model)
+## POS Item _(model)_
 
-* display_name (string)
+* display_name _(string)_
 
-* price (number)
+* price _(number)_
 
-* food_included (array of Prepared Food objects)
+* food_included _(array) Prepared Food objects_
 
 `
 // {"Cheese Pizza", $10, [Cheese Pizza]}
 // {"Cheese Pizza Combo", $12, [Cheese Pizza, Soda]}
 `
 
-## Prepared Food (model)
-## 
+## Prepared Food _(model)_
+
+## Recipe _(model)_
 
 * **Recipe**: [Food Produced, Quantity produced by recipe, Ingredients, Directions]
 
-* * **Ingredients**: (a property of the Recipe) [ingredient name, IngredientQuantity]
+## Ingredient _(model)_
 
-* * * **IngredientQuantity**: [numeric quantity, unit of measurement]
+* product _(object)_ 
+
+can be either a Food Product purchased from a vendor or a Prepared Food that has already been made
+
+* quantity _(object)_ 
+
+a Measurement with both numeric quantity and unit of measure
+
+## Measurement _(model)_
+
+* numeric_quantity (float)
+
+* unit_of_measure (string)
+
+`{numeric_quantity: 2, unit_of_measure: "ounces"}`
+
+
+
 
 
 

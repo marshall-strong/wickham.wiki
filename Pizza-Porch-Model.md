@@ -60,9 +60,9 @@ The POS items that are available for sale at the kitchen
 
 ## Ingredient _(model)_
 
-* product _(object) Food Product or Prepared Food object_ 
+* name _(string)_
 
-can be either a Food Product purchased from a vendor or a Prepared Food that has already been made
+* product_id _(foreign key) Food Product_ 
 
 * quantity _(object) Measurement object_ 
 
@@ -82,12 +82,23 @@ a Measurement with both numeric quantity and unit of measure
 
 
 ### Pizza Recipe
-`[
-Cheese Pizza, 
-1 pizza, 
-[ [crust, [1,count]], [sauce, [2,ounces]], [cheese, [1,cup] ],
-"Here are the steps for making a pizza...",
-]`
+* prepared_food_id _(foreign key)_
+* quantity_produced _(object) Measurement object_
+* ingredients _(array) Ingredient objects_
+* directions _(string)_
+`
+// Cheese Pizza Recipe
+{
+  prepared_food_id: Cheese Pizza id,
+  quantity_produced: {numeric_quantity:1, unit_of_measure:"count"},
+  ingredients: [ 
+    {"crust", ProductObj, {1,"count"}}, 
+    {"sauce", ProductObj, {2,"ounces"}}, 
+    {"cheese", ProductObj, {1,"cup"}},
+  ],
+  directions: "Here are the steps for making a pizza...",
+}
+`
 
 ### Paper/Plastic Products (model)
 
@@ -105,11 +116,6 @@ Paper/Plastic Products are used/consumed when making/serving food to the custome
 
 The percentage of barnyard customers who purchase a meal
 
-### Projected Attendance x Conversion Rate = Projected Sales
+### (Projected Attendance) * (Conversion Rate) = Projected Sales
 
-`
-Thursday 6/24: 
-Friday 6/25: 
-Saturday 6/26: 
-Sunday 6/27: 
-`
+`// Thursday 6/24: (150 projected guests) * (20% conversion rate) = 30 projected pizza sales`

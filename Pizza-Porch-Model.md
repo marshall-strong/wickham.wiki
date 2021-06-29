@@ -1,6 +1,6 @@
 # Pizza Porch Model
 
-## Building (model)
+## Building _(model)_
 
 * kitchens (array)
 

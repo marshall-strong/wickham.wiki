@@ -45,19 +45,26 @@ The POS items that are available for sale at the kitchen
 // {"Cheese Pizza Combo", $12, [Cheese Pizza, Soda]}
 `
 
-## Prepared Food _(model)_
+## Prepared Food _(model)_ 
+
+* recipes _(array) Recipe objects_
+
+* paper_products _(array) Paper Product objects_
 
 ## Recipe _(model)_
 
-* **Recipe**: [Food Produced, Quantity produced by recipe, Ingredients, Directions]
+* prepared_food_id _(foreign key)_
+* quantity_produced _(object) Measurement object_
+* ingredients _(array) Ingredient objects_
+* directions _(string)_
 
 ## Ingredient _(model)_
 
-* product _(object)_ 
+* product _(object) Food Product or Prepared Food object_ 
 
 can be either a Food Product purchased from a vendor or a Prepared Food that has already been made
 
-* quantity _(object)_ 
+* quantity _(object) Measurement object_ 
 
 a Measurement with both numeric quantity and unit of measure
 

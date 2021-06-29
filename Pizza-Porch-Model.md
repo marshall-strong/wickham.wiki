@@ -1,6 +1,6 @@
 # Pizza Porch Model
 
-## Building Model
+## Building (model)
 
 * kitchens (array)
 
@@ -8,7 +8,7 @@ a **Building** can contain one or more **Kitchens**
 
 `// the Food Barn is one of the Buildings at Wickham Farms`
 
-## Kitchen Model
+## Kitchen (model)
 
 * name (string)
 
@@ -32,7 +32,7 @@ The POS items that are available for sale at the kitchen
 // eventually, the model will expand to offer Combos and drinks
 `
 
-## POS Item Model
+## POS Item (model)
 
 * display_name (string)
 
@@ -45,7 +45,7 @@ The POS items that are available for sale at the kitchen
 // {"Cheese Pizza Combo", $12, [Cheese Pizza, Soda]}
 `
 
-## Prepared Food Model
+## Prepared Food (model)
 ## 
 
 * **Recipe**: [Food Produced, Quantity produced by recipe, Ingredients, Directions]
@@ -64,7 +64,7 @@ Cheese Pizza,
 "Here are the steps for making a pizza...",
 ]`
 
-### Paper/Plastic Products
+### Paper/Plastic Products (model)
 
 Paper/Plastic Products are used/consumed when making/serving food to the customer
 

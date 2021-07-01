@@ -1,34 +1,69 @@
 # Pizza Porch Model
 
 ## Models
-* Measurement
-* * quantity (float)
-* * unit (string)
-* Building 
-* * name (string)
-* * kitchens (array) (Obj:Kitchen)
-* Kitchen 
-* * name (string) 
-* * food_prepared (array) (Obj:Prepared Food)
-* * pos_menu (array) (Obj:POS Item)
-* POS Item 
-* * name (string) 
-* * price (float)
-* * food_included (array) (Obj:Prepared Food)
-* Prepared Food 
-* * name (string)
-* * paper_products (array) (Obj:Vendor Product)
-* * recipe_quantity_produced (Obj:Measurement)
-* * recipe_ingredients (array) (Obj:Ingredient)
-* * recipe_directions (string)
-* Ingredient
-* * name (string) 
-* * quantity (Obj:Measurement) 
-* * product_used (Obj:Vendor Product)
-* Vendor
-* * name (string) 
-* * invoices (array) (Obj:Vendor Invoice)
-* Vendor Invoice
+
+* **Measurement**
+  * quantity (float)
+  * unit (string)
+
+* **Building** 
+  * name (string)
+  * kitchens (array) (Obj:Kitchen)
+
+* **Kitchen**
+  * name (string) 
+  * food_prepared (array) (Obj:Prepared Food)
+  * pos_menu (array) (Obj:POS Item)
+
+* **POS Item**
+  * name (string) 
+  * price (float)
+  * food_included (array) (Obj:Prepared Food)
+
+* **Prepared Food**
+  * name (string)
+  * paper_products (array) (Obj:Vendor Product)
+  * recipe_quantity_produced (Obj:Measurement)
+  * recipe_ingredients (array) (Obj:Ingredient)
+  * recipe_directions (string)
+
+* **Ingredient**
+  * name (string) 
+  * quantity (Obj:Measurement) 
+  * product_used (Obj:Vendor Product)
+
+* **Vendor**
+  * name (string) 
+  * invoices (array) (Obj:Vendor Invoice)
+
+* **Vendor Invoice (Regional)**
+  * invoice_date
+  * invoice_number
+  * bill_to
+  * ship_to
+  * customer_number
+  * customer_order_number
+  * release_number
+  * ordered_by
+  * salesperson
+  * csr
+  * ship_via
+  * terms
+  * ship_date
+  * order_date
+
+* **Vendor Product (Regional)**
+  * order_qty
+  * ship_qty
+  * description
+  * part_no
+  * tax
+  * unit_price
+  * ext_prc
+  * _other Product properties not on the invoice_
+  * storage_temp
+  * cook_temp
+  * **subdivisions...**
 
 ### Building _(model)_
 

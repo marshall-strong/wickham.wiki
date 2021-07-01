@@ -100,7 +100,7 @@
 ```js
 {
   name: "Cheese Pizza", // (string)
-  paper_products: ["PizzaBoxObj], // (array) [Obj:Vendor Product]
+  paper_products: ["PizzaBoxObj"], // (array) [Obj:Vendor Product]
   recipe_quantity_produced: {1, "count"}, // ([Obj:Measurement])
   recipe_ingredients: ["CrustObj", "SauceObj", "CheeseObj"], // (array) [Obj:Ingredient]
   recipe_directions: "This is how to make a pizza...", // (string)

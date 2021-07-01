@@ -3,38 +3,40 @@
 ## Models
 
 * **Measurement**
-  * quantity (float)
-  * unit (string)
+  * quantity _(float)_
+  * unit _(string)_
 
 * **Building** 
-  * name (string)
-  * kitchens (array) (Obj:Kitchen)
+  * name _(string)_
+  * kitchens _(array)_ [Obj:Kitchen]
 
 * **Kitchen**
-  * name (string) 
-  * food_prepared (array) (Obj:Prepared Food)
-  * pos_menu (array) (Obj:POS Item)
+  * name _(string)_ 
+  * food_prepared _(array)_ [Obj:Prepared Food]
+  * pos_menu _(array)_ [Obj:POS Item]
 
 * **POS Item**
-  * name (string) 
-  * price (float)
-  * food_included (array) (Obj:Prepared Food)
+  * name _(string)_ 
+  * price _(float)_
+  * food_included _(array)_ [Obj:Prepared Food]
 
 * **Prepared Food**
-  * name (string)
-  * paper_products (array) (Obj:Vendor Product)
-  * recipe_quantity_produced (Obj:Measurement)
-  * recipe_ingredients (array) (Obj:Ingredient)
-  * recipe_directions (string)
+  * name _(string)_
+  * paper_products _(array)_ [Obj:Vendor Product]
+  * recipe_quantity_produced _([Obj:Measurement])_
+  * recipe_ingredients _(array)_ [Obj:Ingredient]
+  * recipe_directions _(string)_
 
 * **Ingredient**
-  * name (string) 
-  * quantity (Obj:Measurement) 
-  * product_used (Obj:Vendor Product)
+  * name _(string)_ 
+  * quantity _[Obj:Measurement]_ 
+  * product_used _([Obj:Vendor Product])_
+  * storage_temp (integer)
+  * cook_temp (integer)
 
 * **Vendor**
   * name (string) 
-  * invoices (array) (Obj:Vendor Invoice)
+  * invoices (array) [Obj:Vendor Invoice]
 
 * **Vendor Invoice (Regional)**
   * invoice_date
@@ -60,9 +62,7 @@
   * tax
   * unit_price
   * ext_prc
-  * _other Product properties not on the invoice_
-  * storage_temp
-  * cook_temp
+  * _other Product properties not on the invoice..._
   * **subdivisions...**
 
 ### Building _(model)_

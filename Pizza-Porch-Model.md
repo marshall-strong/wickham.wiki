@@ -65,6 +65,97 @@
   * _other Product properties not on the invoice..._
   * **subdivisions...**
 
+## Sample Objects
+### Measurement
+```js
+{
+  quantity: 2, // (float)
+  unit: "ounces", // (string)
+}
+```
+### Building
+```js
+{
+  name: "Food Barn", // (string)
+  kitchens: ["PizzaPorchObj", "FreshGrillObj"], // (array) [Obj:Kitchen]
+}
+```
+### Kitchen
+```js
+{
+  name:"Pizza Porch", // (string)
+  food_prepared: ["CheesePizzaObj"], // (array) [Obj:Prepared Food]
+  pos_menu: ["CheesePizzaPOSObj"], // (array) [Obj:POS Item]
+}
+```
+### POS Item
+```js
+{
+  name: "Cheese Pizza", // (string)
+  price: 10.00, // (float)
+  food_included: ["CheesePizzaObj"], // (array) [Obj:Prepared Food]
+}
+```
+### Prepared Food
+```js
+{
+  name: "Cheese Pizza", // (string)
+  paper_products: ["PizzaBoxObj], // (array) [Obj:Vendor Product]
+  recipe_quantity_produced: {1, "count"}, // ([Obj:Measurement])
+  recipe_ingredients: ["CrustObj", "SauceObj", "CheeseObj"], // (array) [Obj:Ingredient]
+  recipe_directions: "This is how to make a pizza...", // (string)
+}
+```
+### Ingredient
+```js
+{
+  name: "crust", // (string)
+  quantity:{2, "ounces"}, // ([Obj:Measurement])
+  product_used: "PizzaCrustVendorProductObj", // ([Obj:Vendor Product])
+  storage_temp: "freezer", // (integer)
+}
+```
+### Vendor
+```js
+{
+name: "Regional Distributors Inc", // (string)
+invoices: ["RegionalInvoiceObj"], // (array) [Obj:Vendor Invoice]
+}
+```
+### Vendor Invoice (Regional)
+```js
+{
+  invoice_date: "",
+  invoice_number: "",
+  bill_to: "",
+  ship_to: "",
+  customer_number: "",
+  customer_order_number: "",
+  release_number: "",
+  ordered_by: "",
+  salesperson: "",
+  csr: "",
+  ship_via: "",
+  terms: "",
+  ship_date: "",
+  order_date: "",
+}
+```
+### Vendor Product (Regional)
+```js
+{
+  order_qty: "",
+  ship_qty: "",
+  description: "",
+  part_no: "",
+  tax: "",
+  unit_price: "",
+  ext_prc: "",
+// other Product properties not on the invoice...
+// subdivisions...
+}
+```
+
 ### Building _(model)_
 
 * kitchens _(array)_

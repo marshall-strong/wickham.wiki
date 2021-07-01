@@ -15,12 +15,12 @@
   * food_prepared _(array)_ [Obj:Prepared Food]
   * pos_menu _(array)_ [Obj:POS Item]
 
-* **POS Item**
+* **Ncr** (POS Item)
   * name _(string)_ 
   * price _(float)_
   * food_included _(array)_ [Obj:Prepared Food]
 
-* **Prepared Food**
+* **Food** (Prepared Food)
   * name _(string)_
   * paper_products _(array)_ [Obj:Vendor Product]
   * recipe_quantity_produced _([Obj:Measurement])_
@@ -38,7 +38,7 @@
   * name (string) 
   * invoices (array) [Obj:Vendor Invoice]
 
-* **Vendor Invoice (Regional)**
+* **Invoice** (Vendor Invoice (Regional))
   * invoice_date
   * invoice_number
   * bill_to
@@ -54,7 +54,7 @@
   * ship_date
   * order_date
 
-* **Vendor Product (Regional)**
+* **Product** (Vendor Product (Regional))
   * order_qty
   * ship_qty
   * description
@@ -88,7 +88,7 @@
   pos_menu: ["CheesePizzaPOSObj"], // (array) [Obj:POS Item]
 }
 ```
-### POS Item
+### Ncr
 ```js
 {
   name: "Cheese Pizza", // (string)
@@ -96,7 +96,7 @@
   food_included: ["CheesePizzaObj"], // (array) [Obj:Prepared Food]
 }
 ```
-### Prepared Food
+### Food
 ```js
 {
   name: "Cheese Pizza", // (string)
@@ -122,7 +122,7 @@ name: "Regional Distributors Inc", // (string)
 invoices: ["RegionalInvoiceObj"], // (array) [Obj:Vendor Invoice]
 }
 ```
-### Vendor Invoice (Regional)
+### Invoice 
 ```js
 {
   invoice_date: "",
@@ -141,7 +141,7 @@ invoices: ["RegionalInvoiceObj"], // (array) [Obj:Vendor Invoice]
   order_date: "",
 }
 ```
-### Vendor Product (Regional)
+### Product
 ```js
 {
   order_qty: "",

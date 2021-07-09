@@ -6,7 +6,7 @@ All ice cream machines must be disassembled, cleaned, and sanitized at least twi
 
 ## YOU WILL NEED:
 
-* 32 oz. plastic container -- for draining any remaining ice cream out of the machine before cleaning it
+* 32 quart plastic container -- for draining any remaining ice cream out of the machine before cleaning it
 * 2 gallon red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer
 * Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine
 * Clean white dish towels -- for use with the Stera Sheen sanitizing solution and for wiping down the machine
@@ -17,25 +17,31 @@ All ice cream machines must be disassembled, cleaned, and sanitized at least twi
 
 ### Removing the Mix
 
-At the end of the day, all mix must be emptied out of the machine. To avoid waste, extra ice cream is drained into 32 oz containers and frozen for later.
+All ice cream mix must be emptied out of the machines before they can be cleaned. To avoid waste, extra ice cream is drained into 32 quart containers and frozen for later.
 
-1. Press the CLEAN button to melt the ice cream mix still in the machine (about 5 minutes).
+1. Ice cream in the machine at the time of cleaning should be drained into a 32 quart plastic container (these are stored upstairs in the Main Barn). Once full, these containers should be stored in the walk-in freezer by the Shop.
 
-2. If any ice cream remains in the machine, it should be drained into a 32 oz. plastic container (stored upstairs in the main barn). Once full, 32 oz. containers should be stored in the walk-in freezer by the Shop.
+2. Once the ice cream is no longer flowing readily, stop filling the 32 quart containers and press the CLEAN button to melt any ice cream mix still in the machine (about 5 minutes).
 
-### Rinsing the Hopper
+3. After 5 minutes, press the CLEAN button again, then drain off and discard any ice cream mix that comes out. 
+
+### Rinsing the Hoppers
 
 Any remaining ice cream must be rinsed out of the machine before it can be properly cleaned and sanitized.
 
-1. Fill the hopper with 2 gallons of cool tap water.
+1. Fill each hopper with 2 gallons of cool tap water.
 
-2. Press the CLEAN button to run the machine. After 30 seconds press the CLEAN button again to stop the auger.
+2. Press the CLEAN button to run the machine. 
 
-3. Open the spigots and drain all water out of the machine.
+3. Use a brush or rag to clean off any ice cream that is stuck to the sides of the hopper.
 
-4. If water is not clear, repeat steps 1-4.
+4. After a few minutes, press the CLEAN button again to stop the auger.
 
-### Cleaning & Sanitizing the Hopper
+5. Open the spigots and drain all water out of the machine.
+
+6. If the water draining out of the machine is not clear, repeat steps 1-6 as necessary. 
+
+### Cleaning & Sanitizing the Hoppers
 
 When sanitizing the inside of the ice cream machine, it is important to use the **Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover)** and **NOT** the normal Sanibet sanitizer from the three basin sinks (milkstone is a buildup caused by the mineral salts in milk, and it requires a special chemical to remove).
 
@@ -50,6 +56,8 @@ When sanitizing the inside of the ice cream machine, it is important to use the 
 5. After 5 minutes, drain the sanitizer out of the machine and discard. 
 
 6. Once the solution has drained, press the CLEAN button to stop the auger and allow the freezing cylinder to drain completely. 
+
+7. Repeat all steps for the second hopper.
 
 ### Disassembling the Front Door
 
@@ -71,7 +79,7 @@ When sanitizing the inside of the ice cream machine, it is important to use the 
 
 3. Once the auger is out, remove the rear seal from the other end of the auger. 
 
-### Cleaning & Sanitizing the Machine
+### Cleaning & Sanitizing the Machine Surfaces
 
 1. Remove the drip tray, then clean and sanitize it in the three basin sinks and allow it to air dry.
 

@@ -25,7 +25,7 @@ All ice cream machines must be disassembled, cleaned, and sanitized at least twi
 
 All ice cream mix must be emptied out of the machines before they can be cleaned. To avoid waste, extra ice cream is drained into 32 quart containers and frozen for later in the walk-in freezer.
 
-** Please note that these steps should be followed for each of the ice cream machine's two hoppers/freezing cylinders.**
+**Please note that these steps should be followed for each of the ice cream machine's two hoppers/freezing cylinders.**
 
 1. Ice cream in the machine at the time of cleaning should be drained into a 32 quart plastic container (these are stored upstairs in the Main Barn). Once full, these containers should be stored in the walk-in freezer by the Shop.
 

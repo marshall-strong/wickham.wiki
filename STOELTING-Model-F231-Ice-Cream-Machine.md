@@ -132,3 +132,26 @@ Ideally, ice cream machines should be reassembled and refilled the same day they
 6. Press the PUSH TO FREEZE button.
 
 7. Once the ice cream in the machine is at 75% consistency, the display will change to read "SERVE". Open the spigot to dispense product. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+''

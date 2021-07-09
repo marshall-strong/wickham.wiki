@@ -6,12 +6,12 @@ All ice cream machines must be disassembled, cleaned, and sanitized at least twi
 
 ## YOU WILL NEED:
 
-* 32 quart plastic container -- for draining any remaining ice cream out of the machine before cleaning it
-* 2 gallon red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer
-* Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine
-* Clean white dish towels -- for use with the Stera Sheen sanitizing solution and for wiping down the machine
+* 32 quart plastic container -- for draining any remaining ice cream out of the machine before cleaning it (located upstairs in Main Barn)
+* 2 gallon red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer (located in Food Barn kitchen)
+* Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine (located in Food Barn chemical closet)
+* Clean white dish towels -- for use with the Stera Sheen sanitizing solution and for wiping down the machine (located in white laundry baskets)
 * Three Basin Sink with metered chemical dispensers -- for cleaning and sanitizing the disassembled parts of the machine
-* Petrol-Gel Sanitary Lubricant -- for lubricating parts when reassembling the machine
+* Petrol-Gel Sanitary Lubricant -- for lubricating parts when reassembling the machine (located in Food Barn chemical closet)
 
 ## Disassembling, Cleaning, & Sanitizing
 

@@ -4,14 +4,14 @@ As of Summer 2021, this machine is currently located in Shakes & Cakes in the Fo
 
 All ice cream machines must be disassembled, cleaned, and sanitized at least twice a week. Ideally this should be done at the end of the day with enough time for the machine to air dry and be reassembled and refilled before employees go home for the evening.
 
-### YOU WILL NEED:
+## YOU WILL NEED:
 
 * 32 oz. plastic container -- for draining any remaining ice cream out of the machine before cleaning it
 * 2 gallon red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer
 * Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine
+* Clean white dish towels -- for use with the Stera Sheen sanitizing solution and for wiping down the machine
 * Three Basin Sink with metered chemical dispensers -- for cleaning and sanitizing the disassembled parts of the machine
 * Petrol-Gel Sanitary Lubricant -- for lubricating parts when reassembling the machine
-* Clean white dish towels
 
 ## Disassembling, Cleaning, & Sanitizing
 

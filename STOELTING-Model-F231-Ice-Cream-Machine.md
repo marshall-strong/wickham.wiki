@@ -37,7 +37,7 @@ All ice cream mix must be emptied out of the machines before they can be cleaned
 
 Before the machine can be properly cleaned and sanitized, all ice cream mix remaining in the hoppers and freezing cylinders must be flushed out with water.
 
-* All steps should be followed for each of the ice cream machine's two hoppers/freezing cylinders
+**Repeat these steps for each of the machine's two hoppers/freezing cylinders**
 
 1. Fill the red plastic bucket with 8 quarts (2 gallons) of cool tap water.
 
@@ -47,7 +47,7 @@ Before the machine can be properly cleaned and sanitized, all ice cream mix rema
 
 4. After a 5 minutes, press the CLEAN button again to stop the auger.
 
-5. Open the spigots and drain all water out of the machine.
+5. Open the spigots to drain all the water out of the machine and back into the red plastic bucket, then discard water in a three basin sink.
 
 6. If the water draining out of the machine is not clear, repeat steps 1-6 as necessary until the water is clear. 
 
@@ -55,37 +55,21 @@ Before the machine can be properly cleaned and sanitized, all ice cream mix rema
 
 When sanitizing the inside of the ice cream machine, it is important to use the **Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover)** and **NOT** the normal Sanibet sanitizer from the three basin sinks. The dairy in our ice cream mix causes mineral salts to build up in our machine -- these mineral deposits are called milkstone, and they require a special chemical in order to be removed (hence the Stera Sheen).
 
-contain mineral  (milkstone is a buildup caused by the mineral salts in milk, and it requires a special chemical to remove).
+**Repeat these steps for each of the machine's two hoppers/freezing cylinders**
 
-## DISASSEMBLING
+1. In a large red sanitizer bucket, add one 2 oz. scoop of Stera-Sheen sanitizing mix to 8 quarts of hot water.
 
-## BRUSH CLEANING
-
-* Sanitizing
-* Disassembling
-* Brush Cleaning
-
-
-
-
-
-### Cleaning & Sanitizing the Hoppers
-
-When sanitizing the inside of the ice cream machine, it is important to use the **Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover)** and **NOT** the normal Sanibet sanitizer from the three basin sinks (milkstone is a buildup caused by the mineral salts in milk, and it requires a special chemical to remove).
-
-1. In a large red sanitizer bucket, add one 2oz. scoop of Stera-Sheen sanitizing mix to 2 gallons of hot water.
-
-2. Pour the sanitizer into the hopper.
+2. Pour the sanitizer solution into the hopper.
 
 3. Press the CLEAN button to start the auger in the freezing cylinder
 
-4. Use brushes or a sponge to scrub the inside of the hopper (be sure to get the sides, the bottom, and the fill.
+4. Use a sponge or rag to clean off any ice cream mix that is stuck to the inside of the hopper. 
 
-5. After 5 minutes, drain the sanitizer out of the machine and discard. 
+5. After 5 minutes, open the spigots to drain all the water out of the machine and back into the red plastic bucket, then discard water in a three basin sink.
 
-6. Once the solution has drained, press the CLEAN button to stop the auger and allow the freezing cylinder to drain completely. 
+6. Once the solution has drained, press the CLEAN button to stop the auger. Place the red bucket back under the spigot and allow any remaining water in the freezing cylinder to drain completely. 
 
-7. Repeat all steps for the second hopper.
+## DISASSEMBLING
 
 ### Disassembling the Front Door
 
@@ -101,11 +85,29 @@ When sanitizing the inside of the ice cream machine, it is important to use the 
 
 ### Disassembling the Augers
 
+**Repeat these steps for each of the machine's two hoppers/freezing cylinders**
+
 1. Remove the front auger support and bushing.
 
 2. Remove the auger assembly from the machine. Pull the auger out of the machine barrel slowly. As the auger is being pulled out, carefully remove each of the plastic flights with springs.
 
 3. Once the auger is out, remove the rear seal from the other end of the auger. 
+
+## BRUSH CLEANING
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Cleaning & Sanitizing the Machine Surfaces
 

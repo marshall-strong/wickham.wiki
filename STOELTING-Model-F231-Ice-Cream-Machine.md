@@ -69,3 +69,47 @@ When sanitizing the inside of the ice cream machine, it is important to use the 
 2. The normal Sanibet sanitizer from the 3 basin sinks can be used to sanitize the disassembled parts, but parts must remain in the sanitizer for at least 5 minutes, and all parts must be allowed to air dry before the machine can be reassembled. 
 
 ## Reassembling & Refilling
+
+Ideally, ice cream machines should be reassembled and refilled the same day they are cleaned and sanitized, after the ice cream machine and the disassembled parts have been given time to air dry. This will give the ice cream time to freeze overnight. 
+
+### Reassemble Parts
+
+1. Assemble all o-rings onto parts dry, without any lubrication. Once o-rings are in the right place, apply a thin film of sanitary lubricant to the exposed surface of the o-ring.
+
+2. Lubricate the rear seal area on the auger shaft with a thin layer of sanitary lubricant. Install the rear seal o-ring. Lubricate the outside of the rear seal o-ring with sanitary lubricant.
+
+3. Lubricate the inside metal surface of the rear seal and install it onto the auger shaft. DO NOT lubricate the outside of the rear auger seal.
+
+4. Lubricate the hex drive end of the auger with a small amount of spline lubricant. 
+
+5. Screw the springs onto the studs in the plastic flights. The springs must be screwed into the flights completely to provide proper compression. 
+
+6. Install the two plastic flights onto the rear of the auger and insert it part way into the freezing cylinder.
+
+7. Install the remaining plastic flights, push the auger into the freezing cylinder, and rotate slowly until the auger engages the drive shaft.
+
+8. Apply a thin layer of sanitary lubricant to the inside and outside of the auger support bushing. Install the bushing onto the auger support and install the auger support into the front of the auger. Rotate the auger support so that one leg of the support points straight up.
+
+9. Apply a thin layer of sanitary lubricant to the o-rings on the spigot body and install the spigot body through the bottom of the front door.
+
+10. Apply a thin film of sanitary lubricant to the door seal o-ring and fit it into the groove on the rear of the front door.
+
+11. Place the front door assembly on the mounting studs and the push front door against the machine carefully.
+
+12. Secure the front door to the machine by placing the knobs on the studs and tightening until finger tight. Do not overtighten. A proper o-ring seal can be observed through the transparent front door.
+
+### Refill Machine and Freeze Ice Cream
+
+1. Only refill the ice cream machine once it has been properly cleaned, sanitized, allowed to air dry, and reassembled. 
+
+2. Make sure the display shows the freezing cylinder is off. If it is not, press the On/Off Left or On/Off Right button to turn it off. 
+
+3. Fill the hopper with at least 2.5 gallons of soft-serve ice cream mix.
+
+4. Place a container under the spigot and open the spigot to drain ~8 oz. of mix out of the machine. This will allow the ice cream mix to flush out any remaining sanitizing solution still left in the machine.
+
+5. Press the On/Off button to turn on the freezing cylinder.
+
+6. Press the PUSH TO FREEZE button.
+
+7. Once the ice cream in the machine is at 75% consistency, the display will change to read "SERVE". Open the spigot to dispense product. 

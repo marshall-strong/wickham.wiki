@@ -10,7 +10,9 @@ All ice cream machines must be disassembled, cleaned, and sanitized at least twi
 * Rinsing
 * Sanitizing
 * Disassembling
-* Brush Cleaning
+* Cleaning
+* Reassembling
+* Refilling
 
 ## YOU WILL NEED:
 
@@ -93,43 +95,21 @@ When sanitizing the inside of the ice cream machine, it is important to use the 
 
 3. Once the auger is out, remove the rear seal from the other end of the auger. 
 
-## BRUSH CLEANING
+## CLEANING
 
+1. Use a three basin sink to wash, rinse, and sanitize the disassembled parts the same way you would any other dirty dishes. The normal Sanibet sanitizer from the 3 basin sinks can be used to sanitize the disassembled parts, but parts must remain in the sanitizer for at least 5 minutes, and all parts must be allowed to air dry before the machine can be reassembled. 
 
+2. Remove the drip tray, wash, rinse, and sanitize it in the three basin sinks, then allow it to air dry.
 
+3. In a large red sanitizer bucket, add one 2 oz. scoop of Stera-Sheen sanitizing mix to 2 gallons of hot water.
 
+4. Use the Stera-Sheen sanitizing solution and a clean dish towel to wipe down and sanitize the inside of the freezing cylinder.
 
+5. Use the Stera-Sheen sanitizing solution and a clean dish towel to wipe down all exterior surfaces of the ice cream machine, then use another clean towel to wipe dry.
 
-
-
-
-
-
-
-
-
-
-### Cleaning & Sanitizing the Machine Surfaces
-
-1. Remove the drip tray, then clean and sanitize it in the three basin sinks and allow it to air dry.
-
-2. In a large red sanitizer bucket, add one 2 oz. scoop of Stera-Sheen sanitizing mix to 2 gallons of hot water.
-
-3. Use the Stera-Sheen sanitizing solution and a clean dish towel to wipe down and sanitize the inside of the freezing cylinder.
-
-4. Use the Stera-Sheen sanitizing solution and a clean dish towel to wipe down all exterior surfaces of the ice cream machine, then use another clean towel to wipe dry.
-
-### Cleaning & Sanitizing the Disassembled Parts
-
-1. Use a three basin sink to wash, rinse, and sanitize the disassembled parts the same way you would any other dirty dishes.
-
-2. The normal Sanibet sanitizer from the 3 basin sinks can be used to sanitize the disassembled parts, but parts must remain in the sanitizer for at least 5 minutes, and all parts must be allowed to air dry before the machine can be reassembled. 
-
-## Reassembling & Refilling
+## REASSEMBLING
 
 Ideally, ice cream machines should be reassembled and refilled the same day they are cleaned and sanitized, after the ice cream machine and the disassembled parts have been given time to air dry. This will give the ice cream time to freeze overnight. 
-
-### Reassemble Parts
 
 1. Assemble all o-rings onto parts dry, without any lubrication. Once o-rings are in the right place, apply a thin film of sanitary lubricant to the exposed surface of the o-ring.
 
@@ -155,7 +135,7 @@ Ideally, ice cream machines should be reassembled and refilled the same day they
 
 12. Secure the front door to the machine by placing the knobs on the studs and tightening until finger tight. Do not overtighten. A proper o-ring seal can be observed through the transparent front door.
 
-### Refill Machine and Freeze Ice Cream
+## REFILLING
 
 1. Only refill the ice cream machine once it has been properly cleaned, sanitized, allowed to air dry, and reassembled. 
 

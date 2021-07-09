@@ -4,20 +4,28 @@ As of Summer 2021, this machine is currently located in Shakes & Cakes in the Fo
 
 All ice cream machines must be disassembled, cleaned, and sanitized at least twice a week. Ideally this should be done at the end of the day with enough time for the machine to air dry and be reassembled and refilled before employees go home for the evening.
 
+## Sections
+* You Will Need:
+* Draining Product
+* Rinsing
+* Sanitizing
+* Disassembling
+* Brush Cleaning
+
 ## YOU WILL NEED:
 
-* 32 quart plastic container -- for draining any remaining ice cream out of the machine before cleaning it (located upstairs in Main Barn)
-* 2 gallon red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer (located in Food Barn kitchen)
-* Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine (located in Food Barn chemical closet)
-* Clean white dish towels -- for use with the Stera Sheen sanitizing solution and for wiping down the machine (located in white laundry baskets)
+* 32 quart plastic container -- for draining any remaining ice cream out of the machine before cleaning it (stored upstairs in the Main Barn)
+* 8 quart red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer (stored in the Food Barn kitchens)
+* Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine (located in the Food Barn chemical closet)
+* Clean white dish towels -- for use with the Stera Sheen sanitizing solution and for wiping down the machine (located in the white laundry baskets)
 * Three Basin Sink with metered chemical dispensers -- for cleaning and sanitizing the disassembled parts of the machine
-* Petrol-Gel Sanitary Lubricant -- for lubricating parts when reassembling the machine (located in Food Barn chemical closet)
+* Petrol-Gel Sanitary Lubricant -- for lubricating parts when reassembling the machine (located in the Food Barn chemical closet)
 
-## Disassembling, Cleaning, & Sanitizing
+## DRAINING PRODUCT
 
-### Removing the Mix
+All ice cream mix must be emptied out of the machines before they can be cleaned. To avoid waste, extra ice cream is drained into 32 quart containers and frozen for later in the walk-in freezer.
 
-All ice cream mix must be emptied out of the machines before they can be cleaned. To avoid waste, extra ice cream is drained into 32 quart containers and frozen for later.
+* All steps should be followed for each of the ice cream machine's two hoppers/freezing cylinders
 
 1. Ice cream in the machine at the time of cleaning should be drained into a 32 quart plastic container (these are stored upstairs in the Main Barn). Once full, these containers should be stored in the walk-in freezer by the Shop.
 
@@ -25,9 +33,9 @@ All ice cream mix must be emptied out of the machines before they can be cleaned
 
 3. After 5 minutes, press the CLEAN button again, then drain off and discard any ice cream mix that comes out. 
 
-### Rinsing the Hoppers
+## RINSING
 
-Any remaining ice cream must be rinsed out of the machine before it can be properly cleaned and sanitized.
+Before the machine can be properly cleaned and sanitized, all ice cream mix remaining in the hoppers and freezing cylinders must be flushed out with water.
 
 1. Fill each hopper with 2 gallons of cool tap water.
 
@@ -40,6 +48,28 @@ Any remaining ice cream must be rinsed out of the machine before it can be prope
 5. Open the spigots and drain all water out of the machine.
 
 6. If the water draining out of the machine is not clear, repeat steps 1-6 as necessary. 
+
+## SANITIZING
+
+## DISASSEMBLING
+
+## BRUSH CLEANING
+
+* Sanitizing
+* Disassembling
+* Brush Cleaning
+
+## Disassembling, Cleaning, & Sanitizingf
+
+### Removing the Mix
+
+
+
+### Rinsing the Hoppers
+
+
+
+
 
 ### Cleaning & Sanitizing the Hoppers
 

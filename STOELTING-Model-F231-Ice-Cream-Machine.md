@@ -4,7 +4,7 @@ As of Summer 2021, this machine is currently located in Shakes & Cakes in the Fo
 
 All ice cream machines must be disassembled, cleaned, and sanitized at least twice a week. Ideally this should be done at the end of the day with enough time for the machine to air dry and be reassembled and refilled before employees go home for the evening.
 
-## Sections
+## SECTIONS
 * You Will Need:
 * Draining Product
 * Rinsing

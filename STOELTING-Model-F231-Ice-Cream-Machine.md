@@ -15,7 +15,7 @@ All ice cream machines must be disassembled, cleaned, and sanitized at least twi
 ## YOU WILL NEED:
 
 * 32 quart plastic container -- for draining any remaining ice cream out of the machine before cleaning it (stored upstairs in the Main Barn)
-* 8 quart red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer (stored in the Food Barn kitchens)
+* 8 quart red sanitizer bucket (the larger size) -- for pouring water into machine and for mixing Stera Sheen sanitizer (stored in the Food Barn kitchens)
 * Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine (located in the Food Barn chemical closet)
 * Clean white dish towels -- for use with the Stera Sheen sanitizing solution and for wiping down the machine (located in the white laundry baskets)
 * Three Basin Sink with metered chemical dispensers -- for cleaning and sanitizing the disassembled parts of the machine
@@ -37,17 +37,19 @@ All ice cream mix must be emptied out of the machines before they can be cleaned
 
 Before the machine can be properly cleaned and sanitized, all ice cream mix remaining in the hoppers and freezing cylinders must be flushed out with water.
 
-1. Fill each hopper with 2 gallons of cool tap water.
+* All steps should be followed for each of the ice cream machine's two hoppers/freezing cylinders
 
-2. Press the CLEAN button to run the machine. 
+1. Fill the red plastic bucket with 8 quarts (2 gallons) of cool tap water.
+
+2. Pour the water into the hopper, then press the CLEAN button to run the machine. 
 
 3. Use a brush or rag to clean off any ice cream that is stuck to the sides of the hopper.
 
-4. After a few minutes, press the CLEAN button again to stop the auger.
+4. After a 5 minutes, press the CLEAN button again to stop the auger.
 
 5. Open the spigots and drain all water out of the machine.
 
-6. If the water draining out of the machine is not clear, repeat steps 1-6 as necessary. 
+6. If the water draining out of the machine is not clear, repeat steps 1-6 as necessary until the water is clear. 
 
 ## SANITIZING
 

@@ -4,6 +4,15 @@ As of Summer 2021, this machine is currently located in Shakes & Cakes in the Fo
 
 All ice cream machines must be disassembled, cleaned, and sanitized at least twice a week. Ideally this should be done at the end of the day with enough time for the machine to air dry and be reassembled and refilled before employees go home for the evening.
 
+### YOU WILL NEED:
+
+* 32 oz. plastic container -- for draining any remaining ice cream out of the machine before cleaning it
+* 2 gallon red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer
+* Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine
+* Three Basin Sink with metered chemical dispensers -- for cleaning and sanitizing the disassembled parts of the machine
+* Petrol-Gel Sanitary Lubricant -- for lubricating parts when reassembling the machine
+* Clean white dish towels
+
 ## Disassembling, Cleaning, & Sanitizing
 
 ### Removing the Mix
@@ -26,7 +35,7 @@ Any remaining ice cream must be rinsed out of the machine before it can be prope
 
 4. If water is not clear, repeat steps 1-4.
 
-### Sanitizing the Hopper
+### Cleaning & Sanitizing the Hopper
 
 When sanitizing the inside of the ice cream machine, it is important to use the **Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover)** and **NOT** the normal Sanibet sanitizer from the three basin sinks (milkstone is a buildup caused by the mineral salts in milk, and it requires a special chemical to remove).
 
@@ -62,7 +71,17 @@ When sanitizing the inside of the ice cream machine, it is important to use the 
 
 3. Once the auger is out, remove the rear seal from the other end of the auger. 
 
-### Cleaning and Sanitizing the Disassembled Parts
+### Cleaning & Sanitizing the Machine
+
+1. Remove the drip tray, then clean and sanitize it in the three basin sinks and allow it to air dry.
+
+2. In a large red sanitizer bucket, add one 2 oz. scoop of Stera-Sheen sanitizing mix to 2 gallons of hot water.
+
+3. Use the Stera-Sheen sanitizing solution and a clean dish towel to wipe down and sanitize the inside of the freezing cylinder.
+
+4. Use the Stera-Sheen sanitizing solution and a clean dish towel to wipe down all exterior surfaces of the ice cream machine, then use another clean towel to wipe dry.
+
+### Cleaning & Sanitizing the Disassembled Parts
 
 1. Use a three basin sink to wash, rinse, and sanitize the disassembled parts the same way you would any other dirty dishes.
 

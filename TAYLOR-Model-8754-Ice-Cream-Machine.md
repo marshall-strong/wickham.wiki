@@ -4,14 +4,32 @@ As of Sumer 2021, this machine is currently located in the Bakery in the Main Ba
 
 All ice cream machines must be disassembled, cleaned, and sanitized at least twice a week. Ideally this should be done at the end of the day with enough time for the machine to air dry and be reassembled and refilled before employees go home for the evening.
 
+## SECTIONS
+* [You Will Need:](https://github.com/marshall-strong/wickham/wiki/STOELTING-Model-F231-Ice-Cream-Machine#you-will-need)
+* [Draining Product](https://github.com/marshall-strong/wickham/wiki/STOELTING-Model-F231-Ice-Cream-Machine#draining-product)
+* [Rinsing](https://github.com/marshall-strong/wickham/wiki/STOELTING-Model-F231-Ice-Cream-Machine#rinsing-hoppers)
+* [Sanitizing](https://github.com/marshall-strong/wickham/wiki/STOELTING-Model-F231-Ice-Cream-Machine#sanitizing-hoppers)
+* [Disassembling](https://github.com/marshall-strong/wickham/wiki/STOELTING-Model-F231-Ice-Cream-Machine#disassembling)
+* [Cleaning](https://github.com/marshall-strong/wickham/wiki/STOELTING-Model-F231-Ice-Cream-Machine#cleaning)
+* [Reassembling](https://github.com/marshall-strong/wickham/wiki/STOELTING-Model-F231-Ice-Cream-Machine#reassembling)
+* [Refilling](https://github.com/marshall-strong/wickham/wiki/STOELTING-Model-F231-Ice-Cream-Machine#refilling)
+
 ## YOU WILL NEED:
 
-* 32 quart plastic container -- for draining any remaining ice cream out of the machine before cleaning it (located upstairs in Main Barn)
-* 2 gallon red sanitizer bucket -- for pouring water into machine and for mixing Stera Sheen sanitizer (located in Food Barn kitchen)
-* Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover) -- for sanitizing the inside of the machine (located in Food Barn chemical closet)
-* Clean white dish towels -- for use with the Stera Sheen sanitizing solution and for wiping down the machine (located in white laundry baskets)
-* Three Basin Sink with metered chemical dispensers -- for cleaning and sanitizing the disassembled parts of the machine
-* Petrol-Gel Sanitary Lubricant -- for lubricating parts when reassembling the machine (located in Food Barn chemical closet)
+* **32 quart plastic container** -- for draining any remaining ice cream out of the machine before cleaning it (stored upstairs in the Main Barn)
+* **8 quart red sanitizer bucket (the larger size)** -- for pouring water into machine and for mixing Stera Sheen sanitizer (stored in the Bakery kitchen)
+* **Stera Sheen Green Label Sanitizer & Cleaner (Milkstone Remover)** -- for sanitizing the inside of the machine (stored in the Bakery kitchen)
+* **Clean white dish towels** -- for use with the Stera Sheen sanitizing solution and for wiping down the machine (located in the white laundry baskets)
+* **Three Basin Sink with metered chemical dispensers** -- for cleaning and sanitizing the disassembled parts of the machine
+* **Petrol-Gel Sanitary Lubricant** -- for lubricating parts when reassembling the machine (located in the Bakery closet)
+
+## DRAINING PRODUCT
+## RINSING HOPPERS
+## SANITIZING HOPPERS
+## DISASSEMBLING
+## CLEANING PARTS
+## REASSEMBLING
+## REFILLING
 
 # Drain Ice Cream
 # Rinse & Scrub Hoppers/Cylinders

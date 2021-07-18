@@ -2,7 +2,7 @@
 
 As of Summer 2021, this machine is currently located in [Shakes & Cakes](https://github.com/marshall-strong/wickham/wiki/Shakes-&-Cakes) in the [Food Barn](https://github.com/marshall-strong/wickham/wiki/Shakes-&-Cakes).
 
-[Manual for STOELTING MODEL F231 Ice Cream Machine](../../files/manuals/stoelting_f231_service_manual.pdf)
+[The information in this documentation is taken primarily from the anual for STOELTING Model F231 Service Manual.](../../files/manuals/stoelting_f231_service_manual.pdf)
 
 All ice cream machines must be disassembled, cleaned, and sanitized at least twice a week. Ideally this should be done at the end of the day with enough time for the machine to air dry and be reassembled and refilled before employees go home for the evening.
 
@@ -25,6 +25,9 @@ All ice cream machines must be disassembled, cleaned, and sanitized at least twi
 * **Three Basin Sink with metered chemical dispensers** -- for cleaning and sanitizing the disassembled parts of the machine
 * **Petrol-Gel Sanitary Lubricant** -- for lubricating parts when reassembling the machine (located in the Food Barn chemical closet)
 
+## DIAGRAMS
+
+
 ## DRAINING PRODUCT
 
 All ice cream mix must be emptied out of the machines before they can be cleaned. To avoid waste, extra ice cream is drained into 32 quart containers and frozen for later in the walk-in freezer. 32 quart plastic containers are stored upstairs in the Main Barn.
@@ -43,7 +46,9 @@ Before the machine can be properly cleaned and sanitized, all ice cream mix rema
 
 **Repeat these steps for each of the machine's two hoppers/freezing cylinders**
 
-1. Fill the red plastic bucket with 8 quarts (2 gallons) of cool tap water.
+1. 
+
+Fill the red plastic bucket with 8 quarts (2 gallons) of cool tap water.
 
 2. Pour the water into the hopper, then press the CLEAN button to initiate a 5 minute cleaning cycle.  
 

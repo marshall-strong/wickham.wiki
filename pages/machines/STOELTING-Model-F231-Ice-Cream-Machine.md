@@ -1,6 +1,8 @@
 # STOELTING Model F231 Ice Cream Machine
 
-As of Summer 2021, this machine is currently located in Shakes & Cakes in the Food Barn.
+As of Summer 2021, this machine is currently located in [Shakes & Cakes](https://github.com/marshall-strong/wickham/wiki/Shakes-&-Cakes) in the [Food Barn](https://github.com/marshall-strong/wickham/wiki/Shakes-&-Cakes).
+
+[Manual for STOELTING MODEL F231 Ice Cream Machine](../../files/manuals/stoelting_f231_service_manual.pdf)
 
 All ice cream machines must be disassembled, cleaned, and sanitized at least twice a week. Ideally this should be done at the end of the day with enough time for the machine to air dry and be reassembled and refilled before employees go home for the evening.
 
@@ -27,13 +29,13 @@ All ice cream machines must be disassembled, cleaned, and sanitized at least twi
 
 All ice cream mix must be emptied out of the machines before they can be cleaned. To avoid waste, extra ice cream is drained into 32 quart containers and frozen for later in the walk-in freezer. 32 quart plastic containers are stored upstairs in the Main Barn.
 
-**Please note that these steps should be followed for each of the ice cream machine's two hoppers/freezing cylinders.**
+**Repeat these steps for each of the machine's two hoppers/freezing cylinders**
 
-1. Ice cream in the machine at the time of cleaning should be drained into a 32 quart plastic container. Open the spigot on the machine like you normally would, and fill 32 quart containers until the ice cream stops flowing readily. Full 32 quart containers should be stored in the walk-in freezer by the Shop.
+1. Ice cream in the machine at the time of cleaning should be drained into a 32 quart plastic container. Open the spigot on the machine like you normally would, and fill 32 quart containers until the ice cream stops flowing readily. Full 32 quart containers should be stored in the walk-in freezer by the Shop or in the Food Barn freezer.
 
-2. Once the ice cream is no longer flowing readily, stop filling the 32 quart containers and press the CLEAN button to start melting any ice cream mix still in the machine. Let the machine run for 5 minutes. 
+2. Once the ice cream is no longer flowing readily, stop filling the 32 quart containers and press the CLEAN button. This will start a 5 minute cleaning cycle where the auger spins to help melt any ice cream mix still in the machine. Let the machine run for the entire 5 minute cycle. 
 
-3. After 5 minutes, press the CLEAN button again to stop the machine. Open the spigots and drain any remaining ice cream mix into the 8 quart red plastic sanitizer bucket. Discard the ice cream mix in the three basin sink, then rinse out the red plastic sanitizer bucket. 
+3. The CLEAN cycle should stop automatically after 5 minutes. Open the spigots and drain any remaining ice cream mix into the 8 quart red plastic sanitizer bucket. Discard the ice cream mix in the three basin sink, then rinse out the red plastic sanitizer bucket. 
 
 ## RINSING HOPPERS
 
@@ -43,15 +45,15 @@ Before the machine can be properly cleaned and sanitized, all ice cream mix rema
 
 1. Fill the red plastic bucket with 8 quarts (2 gallons) of cool tap water.
 
-2. Pour the water into the hopper, then press the CLEAN button to turn on the auger inside the machine. 
+2. Pour the water into the hopper, then press the CLEAN button to initiate a 5 minute cleaning cycle.  
 
-3. Use a brush or rag to clean off any ice cream that is stuck to the sides of the hopper.
+3. While the CLEAN cycle is running, use a brush or rag to clean off any ice cream that is stuck to the sides of the hopper.
 
-4. After a 5 minutes, press the CLEAN button again to stop the auger.
+4. Once the CLEAN cycle ends, open the spigots and drain all of the water out of the hopper and into the red plastic bucket.
 
-5. Open the spigots and drain all the water out of the machine and back into the red plastic bucket, then discard water in a three basin sink.
+5. If the water flowing out of the hopper is not clear, repeat steps 1-5 as many times as necessary until the water draining into the bucket is no longer milky.
 
-6. If the water draining out of the machine is not clear, repeat steps 1-6 as necessary until the water is clear. 
+6. If a hopper needs another CLEAN cycle run but the machine says 'MAXIMUM CLEANING TIME REACHED', try turning the hopper off and on again. 
 
 ## SANITIZING HOPPERS
 
@@ -65,9 +67,9 @@ When sanitizing the inside of the ice cream machine, it is important to use the 
 
 3. Press the CLEAN button to start the auger in the freezing cylinder.
 
-4. Use a sponge or rag to clean off any ice cream mix that is stuck to the inside of the hopper. 
+4. While the CLEAN cycle is running, use a sponge or rag to wipe down the inside walls of the hopper to make sure that all ice cream mix is removed and that the solution sanitizes the entire hopper. Make sure to get around the mix level probe. 
 
-5. After 5 minutes, open the spigots to drain all the water out of the machine and back into the red plastic bucket, then discard water in a three basin sink.
+5. Once the CLEAN cycle stops after 5 minutes, open the spigots and drain the sanitizing solution back into the 8 quart red bucket.
 
 6. Once the solution has drained, press the CLEAN button to stop the auger. Place the red bucket back under the spigot and allow any remaining water in the freezing cylinder to drain completely. 
 
